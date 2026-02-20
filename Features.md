@@ -1,2 +1,0 @@
-- `hardcopy`: Keep everything close at hand
-- `bootstrap`: Stand up a new document structure from-scratch
