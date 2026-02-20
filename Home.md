@@ -1,1 +1,1 @@
-Welcome to the hardcopy wiki!
+Keep everything close at hand
